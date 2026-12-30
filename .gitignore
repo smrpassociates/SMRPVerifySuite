@@ -1,0 +1,35 @@
+# Dependencies & build output
+node_modules
+dist
+*.tsbuildinfo
+
+# Environment & secrets (keep the example, ignore everything real)
+.env
+.env.*
+!.env.example
+
+# Logs & test/coverage output
+*.log
+npm-debug.log*
+coverage
+test-results
+playwright-report
+
+# Supabase local state
+supabase/.temp
+supabase/.branches
+
+# Client data & exports — never commit registers, backups or reports
+backups/
+exports/
+client-data/
+*.backup.zip
+*-backup-*.zip
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
